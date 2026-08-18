@@ -84,9 +84,7 @@ Designed and simulated entirely in **Proteus**, with firmware structured using a
 ```
 ├── Sender_Node/          # Firmware source code for the Sender ATmega32 (LM35 + LDR + UART TX)
 ├── Receiver_Node/        # Firmware source code for the Receiver ATmega32 (UART RX + LCD + Fan + Button)
-├── Proteus_Simulation/   # Proteus project files (.pdsprj)
-│   ├── Sender.pdsprj     # Labeled "Sender" in schematic
-│   └── Receiver.pdsprj   # Labeled "Receiver" in schematic
+├── final project.pdsprj  # Proteus project files (.pdsprj)
 └── README.md
 ```
 
